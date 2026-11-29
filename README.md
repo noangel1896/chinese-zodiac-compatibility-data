@@ -45,6 +45,13 @@ Years matter: the animal comes from the birth year, and the Chinese year turns o
 at lunar new year rather than January 1 — someone born in January or the first days
 of February belongs to the previous year's animal.
 
+## Also archived on
+
+- Hugging Face dataset card — browse both tables in the browser:
+  https://huggingface.co/datasets/noangel1896/chinese-zodiac-compatibility
+- Zenodo archive with a permanent DOI — cite this if you use the data:
+  https://doi.org/10.5281/zenodo.24643291
+
 ## Used by
 
 Chinese Zodiac Match — a free compatibility test built on this table:
